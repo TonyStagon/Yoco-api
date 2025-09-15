@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Environment variables - ignore sensitive files but keep examples
+.env
+.env.local
+.env.development
+.env.production
+!.env.example
+
+# System files
+.DS_Store
+.env
+.env
+.env
